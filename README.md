@@ -1,6 +1,10 @@
 # vital_monitor —— 多通道生理信号趋势监测上位机
 
 > 医疗监护趋势图上位机模块。技术栈：C++17 + Qt6 Quick（QML）+ QPainter + 多线程 + 环形缓冲区。
+> <img width="1920" height="1032" alt="ScreenShot_2026-11-17_142741_344" src="https://github.com/user-attachments/assets/03c7237f-be34-45d6-98d1-28f6418b8088" />
+> <img width="1920" height="1032" alt="ScreenShot_2026-11-17_142911_264" src="https://github.com/user-attachments/assets/957a6641-a26b-46ac-87e9-64a397d616c3" />
+
+
 
 ---
 
